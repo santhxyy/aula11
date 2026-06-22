@@ -21,7 +21,7 @@ If you are a fan of Brazilian literature or Bossa Nova, feel free to explore the
 
 ## 🛠️ Metadata
 * **Original Creation Date:** 2024
-* **Author of the Repository:** [Your Name/Username]
+* **Author of the Repository:** Jamilly Santos
 * **Language:** Portuguese (Source) / English (Documentation)
 
 ---
